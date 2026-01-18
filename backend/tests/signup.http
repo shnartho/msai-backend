@@ -1,0 +1,10 @@
+### Signup Endpoint Test
+POST https://kze938i9b2.execute-api.eu-west-3.amazonaws.com/prod/signup
+Content-Type: application/json
+
+{
+  "email": "testuser_{{$timestamp}}@example.com",
+  "password": "TestPassword123!",
+  "name": "Test User",
+  "address": "123 Test Street, Test City"
+}
